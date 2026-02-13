@@ -6,7 +6,7 @@
     "cors": "^2.8.5",
     "draft-js": "^0.11.2",
     "draftjs-to-html": "^0.8.4",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "finalhandler": "^1.1.2",
     "html-to-draftjs": "^1.4.0",
     "morgan": "^1.9.1",
@@ -14,7 +14,7 @@
     "react": "^16.12.0",
     "react-dom": "^16.12.0",
     "react-draft-wysiwyg": "^1.13.2",
-    "react-scripts": "3.2.0",
+    "react-scripts": "5.0.1",
     "serve-static": "^1.14.1"
   },
   "scripts": {
